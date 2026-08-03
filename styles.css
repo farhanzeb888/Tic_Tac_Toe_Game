@@ -1,9 +1,17 @@
-.row{
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.row {
     display: flex;
 }
-.col{
-    height: 60px;
-    width: 60px;
+
+.col {
+    height: 65px;
+    width: 65px;
     border: 1px solid black;
     display: flex;
     justify-content: center;
